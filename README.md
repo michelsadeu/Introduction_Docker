@@ -1,5 +1,5 @@
 # Introduction_Docker
-## 1. Pour Ubuntu 22.04 (Jammy) ou supérieur
+## 1. Pour Ubuntu 22.04 (Jammy) ou supérieur vu chez Schneider.
 ## libssl1.1 n'est plus disponible dans les dépôts par défaut. Vous pouvez télécharger et installer manuellement le paquet :
 
 
